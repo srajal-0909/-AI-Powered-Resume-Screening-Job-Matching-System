@@ -1,0 +1,4 @@
+method,ndcg@3,ndcg@6,mrr,precision@2,spearman_rho
+TF-IDF Only,1.0,0.9972,1.0,1.0,0.9318
+Semantic Embeddings (MiniLM),0.9817,0.9804,1.0,0.6667,0.8729
+Hybrid Matcher,1.0,0.9972,1.0,1.0,0.9318

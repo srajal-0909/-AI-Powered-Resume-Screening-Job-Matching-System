@@ -1,0 +1,12 @@
+Machine Learning Data Scientist - Risk & Fraud
+
+About the Role:
+Join our Risk ML team to build tabular fraud detection models, SQL feature pipelines, and calibrated scoring services.
+
+Required Qualifications:
+- 3+ years of industry experience in Python, SQL, and PostgreSQL.
+- Deep proficiency in Scikit-learn, XGBoost, Random Forest, and Pandas/NumPy.
+- Experience handling imbalanced datasets and deploying scoring endpoints via FastAPI.
+
+Preferred Qualifications:
+- Docker, MLflow, and REST APIs.

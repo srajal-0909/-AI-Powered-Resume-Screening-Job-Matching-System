@@ -1,0 +1,12 @@
+Senior Backend & MLOps Platform Engineer
+
+About the Role:
+Scale our core inference platform, API gateway, and automated ML deployment pipelines.
+
+Required Qualifications:
+- 4+ years of backend engineering experience with Python and FastAPI REST APIs.
+- Production mastery of Docker, Kubernetes, AWS, PostgreSQL, and Redis.
+- Experience with CI/CD automation, Linux, and MLflow or Airflow.
+
+Preferred Qualifications:
+- Spark and GitOps experience.

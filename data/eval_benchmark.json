@@ -1,0 +1,38 @@
+[
+  {
+    "job_id": "senior_nlp_rag_engineer",
+    "job_file": "senior_nlp_rag_engineer.txt",
+    "relevance_grades": {
+      "ananya_sharma_ml_nlp.pdf": 3,
+      "carlos_mendez_nlp_research.pdf": 2,
+      "david_kim_junior_ml.pdf": 1,
+      "maya_lin_backend_mlops.pdf": 1,
+      "rohan_patel_data_scientist.pdf": 0,
+      "priya_nair_fullstack.pdf": 0
+    }
+  },
+  {
+    "job_id": "ml_fraud_data_scientist",
+    "job_file": "ml_fraud_data_scientist.txt",
+    "relevance_grades": {
+      "rohan_patel_data_scientist.pdf": 3,
+      "ananya_sharma_ml_nlp.pdf": 2,
+      "maya_lin_backend_mlops.pdf": 1,
+      "david_kim_junior_ml.pdf": 1,
+      "priya_nair_fullstack.pdf": 0,
+      "carlos_mendez_nlp_research.pdf": 0
+    }
+  },
+  {
+    "job_id": "backend_mlops_platform",
+    "job_file": "backend_mlops_platform.txt",
+    "relevance_grades": {
+      "maya_lin_backend_mlops.pdf": 3,
+      "ananya_sharma_ml_nlp.pdf": 2,
+      "priya_nair_fullstack.pdf": 1,
+      "rohan_patel_data_scientist.pdf": 1,
+      "carlos_mendez_nlp_research.pdf": 0,
+      "david_kim_junior_ml.pdf": 0
+    }
+  }
+]

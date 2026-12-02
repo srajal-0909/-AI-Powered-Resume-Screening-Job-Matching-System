@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1113 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+(Rohan Patel) Tj
+T* (rohan.patel@example.com | +1-312-555-0198 | linkedin.com/in/rohanpatel) Tj
+T* () Tj
+T* (SUMMARY) Tj
+T* (Data Scientist with 4 years of experience in tabular predictive modeling, fraud analytics,) Tj
+T* (SQL feature engineering, and gradient boosting pipelines.) Tj
+T* () Tj
+T* (EXPERIENCE) Tj
+T* (Data Scientist, PayGuard Corp \(2021 - Present\)) Tj
+T* (- Engineered SQL window-function features on PostgreSQL for card fraud detection.) Tj
+T* (- Built XGBoost, Random Forest, and Logistic Regression classifiers in Scikit-learn.) Tj
+T* (- Handled severe class imbalance with SMOTE and calibrated thresholds for precision/recall.) Tj
+T* (Junior Data Analyst, RetailMetrics \(2020 - 2021\)) Tj
+T* (- Built Python, Pandas, and NumPy reporting scripts and REST APIs for inventory forecasting.) Tj
+T* () Tj
+T* (SKILLS) Tj
+T* (Python, SQL, PostgreSQL, Scikit-learn, XGBoost, Random Forest, Logistic Regression,) Tj
+T* (Pandas, NumPy, FastAPI, Docker, Git, REST APIs, Linux) Tj
+T* () Tj
+T* (EDUCATION) Tj
+T* (B.Tech in Data Science and Engineering \(2016 - 2020\)) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1476
+%%EOF

@@ -1,0 +1,30 @@
+{
+  "num_resumes": 6,
+  "num_jobs": 3,
+  "ranking_methods": [
+    {
+      "method": "TF-IDF Only",
+      "ndcg@3": 1.0,
+      "ndcg@6": 0.9972,
+      "mrr": 1.0,
+      "precision@2": 1.0,
+      "spearman_rho": 0.9318
+    },
+    {
+      "method": "Semantic Embeddings (MiniLM)",
+      "ndcg@3": 0.9817,
+      "ndcg@6": 0.9804,
+      "mrr": 1.0,
+      "precision@2": 0.6667,
+      "spearman_rho": 0.8729
+    },
+    {
+      "method": "Hybrid Matcher",
+      "ndcg@3": 1.0,
+      "ndcg@6": 0.9972,
+      "mrr": 1.0,
+      "precision@2": 1.0,
+      "spearman_rho": 0.9318
+    }
+  ]
+}

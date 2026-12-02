@@ -1,0 +1,13 @@
+Senior NLP & RAG Engineer
+
+About the Role:
+We are hiring a Senior NLP Engineer to build semantic search, document parsing, and retrieval-augmented generation (RAG) microservices in production.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Python and production NLP systems.
+- Strong expertise with Hugging Face Transformers, PyTorch, and embedding models.
+- Experience designing RAG pipelines with LangChain and vector stores such as FAISS or Chroma.
+- Proven experience deploying ML APIs with FastAPI and Docker.
+
+Preferred Qualifications:
+- Kubernetes, AWS, SQL, and CI/CD experience.
